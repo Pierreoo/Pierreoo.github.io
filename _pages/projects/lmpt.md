@@ -5,7 +5,7 @@ title: "LmPT: Conditional Point Transformer for Anatomical Landmark Detection on
 seo_title: "LmPT"
 favicon_emoji: "🦴"
 excerpt: "A conditional point transformer for automatic anatomical landmark detection on 3D point clouds, learning across human and dog femurs for translational research."
-venue: "ISBI Oral 2026"
+venue: "ISBI 2026 Oral"
 venue_url: "https://biomedicalimaging.org/2026/"
 
 authors:

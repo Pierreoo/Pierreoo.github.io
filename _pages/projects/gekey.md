@@ -5,7 +5,7 @@ title: "GEKey: Learning Geodesic Eccentric 3D Keypoints via Self-Supervision"
 seo_title: "GEKey"
 favicon_emoji: "🔑"
 excerpt: "A self-supervised framework that turns local maxima of the geodesic eccentricity transform into pseudo-labels for 3D keypoint detection, setting a new state of the art on KeypointNet."
-venue: "BMVC Oral 2026"
+venue: "BMVC 2026 Best&nbsp;Paper&nbsp;Award"
 venue_url: "https://bmvc2026.bmva.org/"
 
 authors:

@@ -50,10 +50,16 @@
     {% endif %}
     <p class="pub-row__meta">
       <span class="pub-row__venue">{% if post.venue_url %}<a href="{{ post.venue_url }}">{{ venue_label }}</a>{% else %}<span>{{ venue_label }}</span>{% endif %}</span>
-      {% if post.distinction %}
-        {% assign distinction_key = post.distinction | downcase %}
-        <span class="pub-row__badge"><i class="fa-solid {% if distinction_key contains 'oral' %}fa-microphone{% else %}fa-award{% endif %}" aria-hidden="true"></i><span>{{ post.distinction }}</span></span>
-      {% endif %}
+      {% for distinction in post.distinction %}
+        {% assign distinction_key = distinction | downcase %}
+        {% if distinction_key contains 'oral' %}
+          <span class="pub-row__badge"><i class="fa-solid fa-microphone" aria-hidden="true"></i><span>{{ distinction }}</span></span>
+        {% elsif distinction_key contains 'award' %}
+          <span class="pub-row__badge pub-row__badge--award"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>{{ distinction }}</span></span>
+        {% else %}
+          <span class="pub-row__badge"><i class="fa-solid fa-award" aria-hidden="true"></i><span>{{ distinction }}</span></span>
+        {% endif %}
+      {% endfor %}
     </p>
     {% if post.link %}
       {% assign link_root = post.link | slice: 0, 10 %}

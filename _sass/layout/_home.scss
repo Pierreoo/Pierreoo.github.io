@@ -357,6 +357,7 @@ $pub-thumb-width: 96px;
 $pub-thumb-width-small: 64px;
 $pub-chip-height: max(26px, 1.45rem);
 $pub-badge-ink: #0b1220;
+$pub-award-gold: #fcd34d;
 
 .pub-row {
   @include home-card;
@@ -574,6 +575,10 @@ $pub-badge-ink: #0b1220;
 
     i {
       font-size: 0.8em;
+    }
+
+    &--award i {
+      color: $pub-award-gold;
     }
   }
 
