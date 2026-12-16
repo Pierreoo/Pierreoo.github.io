@@ -101,7 +101,7 @@ yandex_site_verification :
 
 
 # Social Sharing
-og_image                 : "profile.jpg" # Social media default site image
+og_image                 : "papers/gekey.webp" # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles

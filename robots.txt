@@ -1,4 +1,8 @@
 User-agent: *
 Disallow: /Pierre_Onghena_CV.pdf
 
+User-agent: Googlebot-Image
+Disallow: /images/profile.jpg
+Disallow: /Pierre_Onghena_CV.pdf
+
 Sitemap: https://pierreoo.github.io/sitemap.xml
